@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-27T00:00:00Z",
+  "locales": [
+    {
+      "code": "pt-BR",
+      "name": "Português (Brasil)",
+      "englishName": "Portuguese (Brazil)",
+      "version": "1.0.22",
+      "author": "TS4 Helper",
+      "downloadUrl": "https://raw.githubusercontent.com/contawa/sims4-cc-manager-locales/main/locales/pt-BR.json",
+      "minAppVersion": "1.0.22",
+      "notes": "Tradução para português brasileiro"
+    }
+  ]
+}
