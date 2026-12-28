@@ -12,15 +12,5 @@
       "minAppVersion": "1.0.22",
       "notes": "Tradução completa para português brasileiro (100% · v1.0.22)"
     }
-    {
-      "code": "de",
-      "name": "Deutsch",
-      "englishName": "German",
-      "version": "1.0.22",
-      "author": "TS4 Helper",
-      "downloadUrl": "https://raw.githubusercontent.com/ts4helper/sims4-cc-manager-locales/main/locales/de.json",
-      "minAppVersion": "1.0.22",
-      "notes": "Vollständige deutsche Übersetzung (100% · v1.0.22)"
-    }
   ]
 }
