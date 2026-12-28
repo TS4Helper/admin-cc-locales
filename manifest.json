@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T06:30:00Z",
+  "updatedAt": "2026-12-28T07:00:00Z",
   "locales": [
     {
       "code": "pt-BR",
@@ -41,6 +41,16 @@
       "downloadUrl": "https://raw.githubusercontent.com/ts4helper/sims4-cc-manager-locales/main/locales/ja.json",
       "minAppVersion": "1.0.22",
       "notes": "日本語への完全翻訳 (100% · v1.0.22)"
+    },
+    {
+      "code": "ru",
+      "name": "Русский",
+      "englishName": "Russian",
+      "version": "1.0.22",
+      "author": "TS4 Helper",
+      "downloadUrl": "https://raw.githubusercontent.com/ts4helper/sims4-cc-manager-locales/main/locales/ru.json",
+      "minAppVersion": "1.0.22",
+      "notes": "Полный перевод на русский язык (100% · v1.0.22)"
     }
   ]
 }
