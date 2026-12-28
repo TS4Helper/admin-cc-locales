@@ -113,7 +113,7 @@
       "automation": {
         "title": "Downloads, Extração e Monitoramento em Tempo Real",
         "autoExtractTitle": "Descompactar arquivos automaticamente ao baixar (.zip, .rar, .7z)",
-        "autoExtractDesc": "Extrai o conteúdo e realoca automaticamente qualquer .ts4script que fique em mais de 1 subpasta de profundidade.",
+        "autoExtractDesc": "Extrai o conteúdo na pasta do criador e realoca automaticamente qualquer .ts4script que fique em mais de 1 subpasta de profundidade.",
         "deleteAfterExtractTitle": "Excluir o arquivo compactado original após extrair com sucesso",
         "deleteAfterExtractDesc": "Mantém sua pasta Mods limpa sem arquivos .zip / .rar sobrando que o jogo ignora.",
         "watchModsTitle": "Monitorar a pasta Mods em tempo real",
@@ -1043,6 +1043,141 @@
           "pageFallback": "a página",
           "renderGone": "A visualização web reiniciou ({{reason}}). Recarregando página..."
         }
+      }
+    },
+    "license": {
+      "callback": {
+        "successTitle": "Conta do Patreon conectada!",
+        "successBody": "Sua licença foi verificada com sucesso. Você já pode fechar esta aba e voltar ao Sims 4 CC Manager.",
+        "errorTitle": "Não foi possível concluir o login",
+        "errorBody": "Houve um problema ao verificar sua conta do Patreon ({{error}}). Volte ao Sims 4 CC Manager e tente novamente."
+      },
+      "tiers": {
+        "free": "Grátis",
+        "vip": "VIP",
+        "insider": "Insider"
+      },
+      "status": {
+        "free": "Plano gratuito",
+        "active": "Ativa",
+        "offline_grace": "Carência offline",
+        "expired": "Expirada",
+        "simulated": "Simulada"
+      },
+      "proGate": {
+        "benefitsTitle": "Incluído com o TS4 Helper VIP",
+        "ctaPrimary": "Conectar Patreon",
+        "ctaSecondary": "Assinar no Patreon",
+        "ctaSettings": "Abrir ajustes de licença",
+        "ctaLater": "Talvez depois",
+        "features": {
+          "post_decisions": {
+            "title": "Aprovar e Descartar publicações",
+            "description": "Aprove downloads verificados, descarte publicações indesejadas e limpe avisos em lote direto do Feed de contraste."
+          },
+          "unlimited_verify": {
+            "title": "Verificação ilimitada de CC",
+            "description": "Você atingiu o limite gratuito de 10 verificações. Assine o VIP no Patreon para verificar publicações e arquivos sem limites."
+          },
+          "unlimited_not_downloaded": {
+            "title": "Histórico completo em \"Não baixados\"",
+            "description": "Explore 100% das publicações pendentes dos seus criadores seguidos sem o limite gratuito de 20%."
+          },
+          "sync_all_patreon": {
+            "title": "Sincronizar todos os criadores do Patreon",
+            "description": "Sincronize automaticamente todos os criadores que você segue no Patreon com um único clique."
+          },
+          "import_patreon_followed": {
+            "title": "Importar criadores seguidos do Patreon",
+            "description": "Importe sua lista completa de criadores seguidos no Patreon diretamente para o TS4 Helper."
+          },
+          "organizer_execute": {
+            "title": "Executar Organizador de CC",
+            "description": "Aplique organização automática em subpastas equilibradas e rotação automática de Descargas na sua pasta Mods."
+          },
+          "duplicates_delete": {
+            "title": "Excluir arquivos CC duplicados",
+            "description": "Remova com segurança arquivos .package e .ts4script duplicados para liberar espaço."
+          },
+          "release_reminders": {
+            "title": "Lembretes e alertas de lançamento",
+            "description": "Receba notificações quando seus criadores seguidos publicarem novos CC ou atualizações de Early Access."
+          },
+          "fast_verify_no_download": {
+            "title": "Verificação rápida sem baixar",
+            "description": "Confira o status de publicações de CC e metadados instantaneamente sem baixar arquivos completos."
+          }
+        }
+      },
+      "promoSidebar": {
+        "expand": "Expandir benefícios VIP",
+        "collapse": "Recolher benefícios VIP",
+        "collapsedLabel": "VIP",
+        "freeQuota": "{{remaining}} / {{limit}} verificações gratuitas restantes",
+        "title": "Desbloqueie o TS4 Helper VIP",
+        "subtitle": "Apoie o desenvolvimento no Patreon e libere todas as ferramentas pro.",
+        "comingSoon": "Em breve",
+        "ctaPrimary": "Conectar Patreon",
+        "ctaSecondary": "Assinar no Patreon",
+        "trustNote": "Verificação segura via Patreon OAuth. Cancele quando quiser.",
+        "benefits": {
+          "unlimitedNotDownloaded": "100% do histórico em \"Não baixados\"",
+          "unlimitedVerify": "Verificação ilimitada de CC",
+          "postDecisions": "Aprovar / Descartar publicações",
+          "syncAndImport": "Sincronizar e importar do Patreon",
+          "organizer": "Organizador automático de CC",
+          "duplicates": "Limpeza segura de duplicados",
+          "reminders": "Lembretes de lançamentos",
+          "fastVerify": "Verificação rápida sem download"
+        }
+      },
+      "card": {
+        "title": "Licença Patreon e VIP",
+        "subtitle": "Conecte sua conta do Patreon para desbloquear os recursos VIP.",
+        "patronLabel": "Patreon",
+        "lastVerified": "Última verificação",
+        "freeQuotaLabel": "Cota gratuita de verificação",
+        "freeQuotaValue": "{{remaining}} / {{limit}} restantes",
+        "benefitsTitle": "Benefícios VIP",
+        "benefitsList": "Verificação ilimitada, 100% do histórico em Não baixados, Aprovar/Descartar publicações, Sincronizar todos e Importar seguidos do Patreon, Organizador em Massa de CC, limpeza segura de duplicados e lembretes de lançamento.",
+        "trustNote": "Sua licença é verificada com segurança via Patreon. Período de carência offline: 7 dias.",
+        "authNotConfigured": "O servidor de autenticação do Patreon não está configurado.",
+        "refreshError": "Não foi possível verificar a licença: {{error}}",
+        "browserOpened": "Login do Patreon aberto no seu navegador.",
+        "connectButton": "Conectar Patreon",
+        "joinPatreonButton": "Assinar no Patreon",
+        "refreshSuccess": "Licença atualizada com sucesso.",
+        "refreshButton": "Atualizar licença",
+        "disconnected": "Conta do Patreon desconectada.",
+        "disconnectButton": "Desconectar",
+        "devTitle": "Simulação de licença (Desenvolvimento)",
+        "devReal": "Real",
+        "devQuotaLabel": "Simular verificações gratuitas usadas:"
+      },
+      "sidebar": {
+        "tooltipVip": "Plano ativo: {{tier}}",
+        "tooltipFree": "Plano gratuito — clique para ver os benefícios VIP"
+      },
+      "badges": {
+        "vip": "VIP",
+        "vipOnlyTitle": "Recurso VIP — clique para saber mais",
+        "verifyQuotaExhaustedTitle": "Cota gratuita de verificação esgotada",
+        "verifyQuota": "{{remaining}}/{{limit}} rest."
+      },
+      "feedLimit": {
+        "title": "Mostrando {{percent}}% das publicações Não baixadas",
+        "descriptionSingular": "{{hidden}} publicação anterior está oculta no plano gratuito.",
+        "descriptionPlural": "{{hidden}} publicações anteriores estão ocultas no plano gratuito.",
+        "downloadedNote": "Publicações baixadas estão sempre visíveis.",
+        "unlockButton": "Desbloquear 100% com VIP"
+      },
+      "modules": {
+        "organizerFreeBanner": "Modo prévia: você pode escanear e visualizar as regras de organização, mas executar as mudanças requer VIP.",
+        "unlockVipCta": "Desbloquear VIP",
+        "organizerVipButton": "Executar organização (VIP)",
+        "duplicatesFreeBanner": "Modo prévia: você pode escanear duplicados, mas excluir arquivos requer VIP.",
+        "notificationsVipTitle": "Lembretes de lançamento (VIP)",
+        "notificationsVipDesc": "Conecte sua licença VIP do Patreon para ativar lembretes automáticos dos seus criadores seguidos."
       }
     }
   }
